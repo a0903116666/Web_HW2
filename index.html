@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tixCraft 風格首頁練習</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 頂端提示列：提示文字（可關閉） -->
+    <div class="top-notice">
+        <div class="top-notice-inner">
+            <span class="notice-dot" aria-hidden="true"></span>
+            <span class="notice-text">請慎防詐騙，切勿相信來路不明的客服通知</span>
+            <button class="icon-button top-close" aria-label="關閉提示">✕</button>
+        </div>
+    </div>
+
+    <!-- 頂端提示列：區域 / 語系切換（固定顯示） -->
+    <div class="top-locale">
+        <div class="top-locale-inner">
+            <button class="locale-btn locale-flag" type="button">
+                <img src="tw-flag.png" alt="台灣國旗" class="locale-flag-img" />
+                <span class="locale-text">TW</span>
+            </button>
+            <button class="locale-btn locale-lang" type="button">
+                <svg class="locale-icon-svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false">
+                    <path d="M9.93 16.41c.23-.35.75-1.26.74-1.24.31-.48.85-.7 1.35-.7h6c.3 0 .48-.18.48-.48V7.01c0-.31-.19-.51-.49-.51H6c-.3 0-.49.2-.49.5v7c0 .3.18.47.49.47h1.78c.87 0 1.04.51 1.1 1.8l.02.4v.05c0 .4.01.59.04.73a3 3 0 001-1.04zm-3.94-.94c-.86 0-1.49-.62-1.49-1.48V7.01c0-.86.63-1.51 1.49-1.51H18c.86 0 1.49.65 1.49 1.5v7c0 .85-.63 1.47-1.48 1.47h-6c-.19 0-.41.09-.51.24.03-.05-.5.87-.75 1.26-.65.96-1.28 1.53-2.02 1.53-.46 0-.7-.33-.78-.8a5.38 5.38 0 01-.07-.96v-.05l-.02-.37c-.03-.7-.08-.85-.1-.85H6z"></path>
+                </svg>
+                <span class="locale-text">中文</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- 主導覽列 -->
+    <header class="site-header">
+        <div class="header-left">
+            <button class="icon-button menu-toggle" aria-label="開啟主選單">☰</button>
+            <div class="logo">
+                <span class="logo-main">tixcraft</span>
+                <span class="logo-sub">ticketmaster Taiwan</span>
+            </div>
+            <nav class="main-nav" aria-label="主選單">
+                <ul class="main-nav-list">
+                    <li><a href="#" class="nav-link is-active">節目資訊</a></li>
+                    <li><a href="#" class="nav-link">最新消息</a></li>
+                    <li><a href="#" class="nav-link">常見問題</a></li>
+                    <li><a href="#" class="nav-link">訂單查詢</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="header-center nav-info">
+            <form class="search-form" action="#">
+                <input type="text" placeholder="搜尋節目" aria-label="搜尋節目">
+                <button type="submit" class="search-button">🔍</button>
+            </form>
+            <div class="search-suggestions" aria-label="搜尋建議" hidden></div>
+        </div>
+
+        <div class="header-right">
+            <button class="icon-text-button btn-login">
+                <span class="btn-login-icon" aria-hidden="true">
+                    <svg class="btn-login-svg" viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true">
+                        <circle cx="12" cy="8" r="4"></circle>
+                        <path d="M5.5 19.5c1.5-3 3.5-4.5 6.5-4.5s5 1.5 6.5 4.5" ></path>
+                    </svg>
+                </span>
+                <span class="btn-login-text">會員登入</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero 輪播區 -->
+        <section class="hero-carousel" aria-label="熱門活動輪播">
+            <div class="hero-slide is-active" data-index="0">
+                <div class="hero-image hero-image-1"></div>
+            </div>
+            <div class="hero-slide" data-index="1">
+                <div class="hero-image hero-image-2"></div>
+            </div>
+            <div class="hero-slide" data-index="2">
+                <div class="hero-image hero-image-3"></div>
+            </div>
+
+            <!-- 左右切換箭頭 -->
+            <button class="hero-arrow hero-prev" aria-label="上一張">‹</button>
+            <button class="hero-arrow hero-next" aria-label="下一張">›</button>
+
+            <div class="hero-dots" role="tablist" aria-label="輪播指示點">
+                <!-- 前 3 顆為可點擊控制輪播，其餘為裝飾用，總共 37 顆 -->
+                <button class="hero-dot is-active" data-target="0" aria-label="輪播第 1 張"></button>
+                <button class="hero-dot" data-target="1" aria-label="輪播第 2 張"></button>
+                <button class="hero-dot" data-target="2" aria-label="輪播第 3 張"></button>
+                <button class="hero-dot"></button>
+                <button class="hero-dot"></button>
+                <button class="hero-dot"></button>
+                <button class="hero-dot"></button>
+                <button class="hero-dot"></button>
+                <button class="hero-dot"></button>
+                <button class="hero-dot"></button>
+                <button class="hero-dot"></button>
+                <button class="hero-dot"></button>
+                <button class="hero-dot"></button>
+                <button class="hero-dot"></button>
+                <button class="hero-dot"></button>
+                <button class="hero-dot"></button>
+                <button class="hero-dot"></button>
+                <button class="hero-dot"></button>
+                <button class="hero-dot"></button>
+                <button class="hero-dot"></button>
+                <button class="hero-dot"></button>
+                <button class="hero-dot"></button>
+                <button class="hero-dot"></button>
+                <button class="hero-dot"></button>
+                <button class="hero-dot"></button>
+                <button class="hero-dot"></button>
+                <button class="hero-dot"></button>
+                <button class="hero-dot"></button>
+                <button class="hero-dot"></button>
+                <button class="hero-dot"></button>
+                <button class="hero-dot"></button>
+                <button class="hero-dot"></button>
+                <button class="hero-dot"></button>
+                <button class="hero-dot"></button>
+                <button class="hero-dot"></button>
+                <button class="hero-dot"></button>
+                <button class="hero-dot"></button>
+                <button class="hero-dot"></button>
+                <button class="hero-dot"></button>
+                <button class="hero-dot"></button>
+            </div>
+        </section>
+
+        <!-- 最新消息 -->
+        <section class="section-block section-news">
+            <div class="section-header">
+                <h2>最新消息</h2>
+                <a href="#" class="more-link">更多</a>
+            </div>
+            <div class="news-grid">
+                <ul class="news-list">
+                    <li>
+                        <span class="tag tag-system">系統公告</span>
+                        <span class="tag tag-new">NEW!</span>
+                        <a href="#" class="news-link">拓元嚴正聲明：禁止不當程式干擾購票秩序</a>
+                    </li>
+                    <li>
+                        <span class="tag tag-system">系統公告</span>
+                        <a href="#" class="news-link">請慎防詐騙，切勿相信來路不明的客服通知</a>
+                    </li>
+                    <li>
+                        <span class="tag tag-system">系統公告</span>
+                        <a href="#" class="news-link">網站防護機制啟動說明</a>
+                    </li>
+                    <li>
+                        <span class="tag tag-system">系統公告</span>
+                        <a href="#" class="news-link">tixCraft membership rules</a>
+                    </li>
+                    <li>
+                        <span class="tag tag-system">系統公告</span>
+                        <a href="#" class="news-link">拓元會員加入辦法</a>
+                    </li>
+                </ul>
+
+                <ul class="news-list">
+                    <li>
+                        <span class="tag tag-new">NEW!</span>
+                        <a href="#" class="news-link">【演出取消之票務辦法公告】羊駝小姐 Malpaca - Now… What? Live in Taipei</a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 節目資訊 -->
+        <section class="section-block section-events">
+            <div class="section-header">
+                <h2>節目資訊</h2>
+                <a href="#" class="more-link">更多</a>
+            </div>
+
+            <div class="event-tabs" role="tablist">
+                <button class="event-tab is-active" data-filter="near">近期演出</button>
+                <button class="event-tab" data-filter="new">最新開賣</button>
+            </div>
+
+            <div class="event-grid">
+                <article class="event-card" data-type="near">
+                    <div class="event-poster"></div>
+                    <div class="event-meta">
+                        <p class="event-date">2026/03/11 (三) ~ 2026/05/03 (日)</p>
+                        <h3 class="event-title">2025-26 T1BL 新竹御頂攻城獅主場賽事</h3>
+                    </div>
+                </article>
+
+                <article class="event-card" data-type="near">
+                    <div class="event-poster"></div>
+                    <div class="event-meta">
+                        <p class="event-date">2026/03/03 (二) ~ 2026/06/25 (四)</p>
+                        <h3 class="event-title">2026 福岡軟銀鷹例行賽門票</h3>
+                    </div>
+                </article>
+
+                <article class="event-card" data-type="near">
+                    <div class="event-poster"></div>
+                    <div class="event-meta">
+                        <p class="event-date">2026/04/09 (四) ~ 2026/04/12 (日)</p>
+                        <h3 class="event-title">永豐金控 | 銀行冠名贊助 G.E.M. 鄧紫棋 I AM GLORIA 世界巡迴演唱會 2.0 – 台北站</h3>
+                    </div>
+                </article>
+
+                <article class="event-card" data-type="near">
+                    <div class="event-poster"></div>
+                    <div class="event-meta">
+                        <p class="event-date">2026/04/11 (六)</p>
+                        <h3 class="event-title">Atree 春樂祭 I：狂放限定「The Bloom：Limited Edition」</h3>
+                    </div>
+                </article>
+
+                <article class="event-card" data-type="new">
+                    <div class="event-poster"></div>
+                    <div class="event-meta">
+                        <p class="event-date">2026/03/04 (二) ~ 2026/09/24 (四)</p>
+                        <h3 class="event-title">2026 北海道日本火腿鬥士隊例行賽入場券</h3>
+                    </div>
+                </article>
+
+                <article class="event-card" data-type="new">
+                    <div class="event-poster"></div>
+                    <div class="event-meta">
+                        <p class="event-date">2026/04/18 (六)</p>
+                        <h3 class="event-title">Billyrrom Asia Tour 2026 "Jupiter" in Taipei</h3>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 外部廣告提示 -->
+        <section class="external-notice">
+            <div class="external-notice-inner">
+                <p>以下為外部廣告網站，與本公司無關，請審慎點擊廣告連結</p>
+                <p>以上為外部廣告網站，與本公司無關，請審慎點擊廣告連結</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-left">
+                <div class="footer-logo">tixCraft<span> ticketmaster Taiwan</span></div>
+                <div class="footer-info">
+                    <h3>客服服務及消費爭議處理</h3>
+                    <p>票務服務單位：拓元股份有限公司 / 統一編號 54651107</p>
+                    <p>客服專線：+886 (02) 8772-9835</p>
+                    <p>客服信箱：服務時間內回覆</p>
+                    <p>客服時間：週一–週五 10:00–12:30 ｜ 13:30–18:00（國定假日暫停服務）</p>
+                </div>
+            </div>
+
+            <div class="footer-right">
+                <h3>相關連結</h3>
+                <ul>
+                    <li><a href="#">關於拓元</a></li>
+                    <li><a href="#">會員服務條款</a></li>
+                    <li><a href="#">隱私權政策</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <p class="footer-copy">
+            © tixCraft, a company of Ticketmaster group. All rights reserved.
+        </p>
+    </footer>
+
+    <!-- 手機版側邊選單 -->
+    <nav class="mobile-nav" aria-label="主選單 (手機版)" aria-hidden="true">
+        <div class="mobile-nav-header">
+            <span>功能選單</span>
+            <button class="icon-button mobile-nav-close" aria-label="關閉選單">✕</button>
+        </div>
+        <ul class="mobile-nav-list">
+            <li><a href="#">節目資訊</a></li>
+            <li><a href="#">最新消息</a></li>
+            <li><a href="#">常見問題</a></li>
+            <li><a href="#">訂單查詢</a></li>
+        </ul>
+    </nav>
+
+    <!-- 側邊選單遮罩 -->
+    <div class="nav-backdrop" hidden></div>
+
+    <!-- 回到頂端按鈕 -->
+    <button class="back-to-top" aria-label="回到頁面頂端" hidden>▲</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
